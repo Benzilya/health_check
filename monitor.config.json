@@ -46,32 +46,28 @@
     }
   ],
   "api": [
-    {
-      "name": "Health endpoint",
-      "path": "/api/health",
-      "status": 200,
-      "maxLatencyMs": 2000,
-      "contentType": "application/json",
-      "requiredFields": [
-        "status",
-        "service"
-      ],
-      "expected": {
-        "status": "ok"
-      }
-    },
-    {
-      "name": "Unknown API route",
-      "path": "/api/does-not-exist",
-      "status": 404,
-      "maxLatencyMs": 2000,
-      "contentType": "application/json",
-      "requiredFields": [
-        "error"
-      ],
-      "expected": {
-        "error": "not_found"
-      }
-    }
-  ]
+  {
+    "name": "Health check",
+    "path": "/api/v1/vsesvoe/health-check",
+    "status": 200,
+    "contentType": "application/json",
+    "maxLatencyMs": 5000
+  },
+  {
+    "name": "Homepage blocks",
+    "path": "/api/v1/vsesvoe/pageblocks/main",
+    "status": 200,
+    "contentType": "application/json",
+    "requiredFields": ["data"],
+    "maxLatencyMs": 5000
+  },
+  {
+    "name": "News",
+    "path": "/api/v1/vsesvoe/news",
+    "status": 200,
+    "contentType": "application/json",
+    "requiredFields": ["data", "meta"],
+    "maxLatencyMs": 5000
+  }
+]
 }
