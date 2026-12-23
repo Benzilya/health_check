@@ -126,5 +126,45 @@
         "actual": true
       }
     ]
+  },
+  {
+    "id": "51276277456-1",
+    "time": "2026-12-23T07:29:05.501Z",
+    "results": [
+      {
+        "name": "Homepage desktop",
+        "type": "UI",
+        "passed": false,
+        "error": "Visible text contains h1",
+        "expected": true,
+        "actual": false
+      },
+      {
+        "name": "Homepage mobile",
+        "type": "UI",
+        "passed": false,
+        "error": "Visible text contains h1",
+        "expected": true,
+        "actual": false
+      },
+      {
+        "name": "Health check",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 961
+      },
+      {
+        "name": "Homepage blocks",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 707
+      },
+      {
+        "name": "News",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 661
+      }
+    ]
   }
 ]
