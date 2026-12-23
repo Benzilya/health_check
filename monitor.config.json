@@ -7,23 +7,9 @@
       "name": "Homepage desktop",
       "path": "/",
       "status": 200,
-      "viewport": {
-        "width": 1280,
-        "height": 800
-      },
-      "selectors": [
-        {
-          "selector": "h1",
-          "text": "QA Health Demo"
-        },
-        {
-          "selector": "a[href='/about']",
-          "text": "About"
-        }
-      ],
-      "links": [
-        "/about"
-      ],
+      "viewport": { "width": 1280, "height": 800 },
+      "selectors": [{ "selector": "h1", "text": "Всё про загородную жизнь" }],
+      "links": ["/news/category/novosti"],
       "noPageErrors": true,
       "noHorizontalScroll": true
     },
@@ -31,43 +17,35 @@
       "name": "Homepage mobile",
       "path": "/",
       "status": 200,
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "selectors": [
-        {
-          "selector": "h1",
-          "text": "QA Health Demo"
-        }
-      ],
+      "viewport": { "width": 390, "height": 844 },
+      "selectors": [{ "selector": "h1", "text": "Всё про загородную жизнь" }],
       "noPageErrors": true,
       "noHorizontalScroll": true
     }
   ],
   "api": [
-  {
-    "name": "Health check",
-    "path": "/api/v1/vsesvoe/health-check",
-    "status": 200,
-    "contentType": "application/json",
-    "maxLatencyMs": 5000
-  },
-  {
-    "name": "Homepage blocks",
-    "path": "/api/v1/vsesvoe/pageblocks/main",
-    "status": 200,
-    "contentType": "application/json",
-    "requiredFields": ["data"],
-    "maxLatencyMs": 5000
-  },
-  {
-    "name": "News",
-    "path": "/api/v1/vsesvoe/news",
-    "status": 200,
-    "contentType": "application/json",
-    "requiredFields": ["data", "meta"],
-    "maxLatencyMs": 5000
-  }
-]
+    {
+      "name": "Health check",
+      "path": "/api/v1/vsesvoe/health-check",
+      "status": 200,
+      "contentType": "application/json",
+      "maxLatencyMs": 5000
+    },
+    {
+      "name": "Homepage blocks",
+      "path": "/api/v1/vsesvoe/pageblocks/main",
+      "status": 200,
+      "contentType": "application/json",
+      "requiredFields": ["data"],
+      "maxLatencyMs": 5000
+    },
+    {
+      "name": "News",
+      "path": "/api/v1/vsesvoe/news",
+      "status": 200,
+      "contentType": "application/json",
+      "requiredFields": ["data", "meta"],
+      "maxLatencyMs": 5000
+    }
+  ]
 }
