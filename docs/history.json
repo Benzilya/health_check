@@ -88,5 +88,43 @@
         "latencyMs": 3
       }
     ]
+  },
+  {
+    "id": "51275429007-1",
+    "time": "2026-12-23T07:24:12.679Z",
+    "results": [
+      {
+        "name": "Homepage desktop",
+        "type": "UI",
+        "passed": false,
+        "error": "Visible text contains h1",
+        "expected": true,
+        "actual": false
+      },
+      {
+        "name": "Homepage mobile",
+        "type": "UI",
+        "passed": false,
+        "error": "Page HTTP status",
+        "expected": 200,
+        "actual": 403
+      },
+      {
+        "name": "Health endpoint",
+        "type": "API",
+        "passed": false,
+        "error": "HTTP status",
+        "expected": 200,
+        "actual": 404
+      },
+      {
+        "name": "Unknown API route",
+        "type": "API",
+        "passed": false,
+        "error": "JSON field: error",
+        "expected": "not_found",
+        "actual": true
+      }
+    ]
   }
 ]
