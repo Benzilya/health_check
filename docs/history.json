@@ -326,5 +326,41 @@
         "latencyMs": 607
       }
     ]
+  },
+  {
+    "id": "52104676126-1",
+    "time": "2026-12-27T11:55:39.425Z",
+    "results": [
+      {
+        "name": "Homepage desktop",
+        "type": "UI",
+        "passed": true,
+        "latencyMs": 5044
+      },
+      {
+        "name": "Homepage mobile",
+        "type": "UI",
+        "passed": true,
+        "latencyMs": 5594
+      },
+      {
+        "name": "Health check",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 644
+      },
+      {
+        "name": "Homepage blocks",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 384
+      },
+      {
+        "name": "News",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 568
+      }
+    ]
   }
 ]
