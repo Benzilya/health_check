@@ -402,5 +402,43 @@
         "latencyMs": 604
       }
     ]
+  },
+  {
+    "id": "52533608637-1",
+    "time": "2026-12-29T13:45:08.982Z",
+    "results": [
+      {
+        "name": "Homepage desktop",
+        "type": "UI",
+        "passed": false,
+        "error": "Link returns 2xx: /news/category/novosti",
+        "expected": true,
+        "actual": false
+      },
+      {
+        "name": "Homepage mobile",
+        "type": "UI",
+        "passed": true,
+        "latencyMs": 4192
+      },
+      {
+        "name": "Health check",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 580
+      },
+      {
+        "name": "Homepage blocks",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 379
+      },
+      {
+        "name": "News",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 653
+      }
+    ]
   }
 ]
