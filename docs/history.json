@@ -520,5 +520,41 @@
         "latencyMs": 443
       }
     ]
+  },
+  {
+    "id": "53147441876-1",
+    "time": "2027-01-01T13:49:54.758Z",
+    "results": [
+      {
+        "name": "Homepage desktop",
+        "type": "UI",
+        "passed": true,
+        "latencyMs": 4988
+      },
+      {
+        "name": "Homepage mobile",
+        "type": "UI",
+        "passed": true,
+        "latencyMs": 4652
+      },
+      {
+        "name": "Health check",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 586
+      },
+      {
+        "name": "Homepage blocks",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 864
+      },
+      {
+        "name": "News",
+        "type": "API",
+        "passed": true,
+        "latencyMs": 476
+      }
+    ]
   }
 ]

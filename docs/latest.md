@@ -1,11 +1,11 @@
 # Latest QA Health Report
 
-**3/5 passed**, 2026-12-31T13:18:06.898Z. Mean successful-check time: 730 ms.
+**5/5 passed**, 2027-01-01T13:49:54.758Z. Mean successful-check time: 2313 ms.
 
 | Check | Result | Duration |
 |---|---|---|
-| Homepage desktop | FAIL | вЂ” ms |
-| Homepage mobile | FAIL | вЂ” ms |
-| Health check | PASS | 619 ms |
-| Homepage blocks | PASS | 1129 ms |
-| News | PASS | 443 ms |
+| Homepage desktop | PASS | 4988 ms |
+| Homepage mobile | PASS | 4652 ms |
+| Health check | PASS | 586 ms |
+| Homepage blocks | PASS | 864 ms |
+| News | PASS | 476 ms |
